@@ -37,7 +37,7 @@ require (
 	github.com/rancher/dynamiclistener v0.7.7
 	github.com/rancher/jsonpath v0.0.0-20250620213443-ad24535cf0c1
 	github.com/rancher/lasso v0.2.5
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261202200309-6920e180a021
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261204115415-e106048cdd7b
 	github.com/rancher/rke v1.8.6
 	github.com/rancher/wrangler/v3 v3.3.5
 	github.com/robfig/cron v1.2.0
@@ -89,11 +89,11 @@ require (
 	github.com/prometheus/client_model v0.6.1 // indirect
 	github.com/prometheus/common v0.62.0 // indirect
 	github.com/prometheus/procfs v0.15.1 // indirect
-	github.com/rancher/aks-operator v1.13.12 // indirect
-	github.com/rancher/ali-operator v1.13.9 // indirect
-	github.com/rancher/eks-operator v1.13.12 // indirect
+	github.com/rancher/aks-operator v1.13.13-rc.1 // indirect
+	github.com/rancher/ali-operator v1.13.10-rc.1 // indirect
+	github.com/rancher/eks-operator v1.13.13-rc.1 // indirect
 	github.com/rancher/fleet/pkg/apis v0.14.13 // indirect
-	github.com/rancher/gke-operator v1.13.13 // indirect
+	github.com/rancher/gke-operator v1.13.14-rc.1 // indirect
 	//TODO: Replace with a tag during un-rc'ing
 	github.com/rancher/norman v0.7.5 // indirect
 	github.com/spf13/pflag v1.0.6 // indirect
