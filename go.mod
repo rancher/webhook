@@ -37,7 +37,7 @@ require (
 	github.com/rancher/jsonpath v0.0.0-20260423141252-c4e0c565a09f
 	github.com/rancher/lasso v0.2.10
 	github.com/rancher/norman v0.10.2
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261204174648-d33d909e66ef
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261207090457-da346db5516c
 	github.com/rancher/rancher/pkg/plan v0.0.0-20260828234415-cde38be6980a
 	github.com/rancher/wrangler/v3 v3.8.0
 	github.com/robfig/cron v1.2.0
@@ -111,7 +111,7 @@ require (
 	github.com/prometheus/procfs v0.21.1 // indirect
 	github.com/rancher/aks-operator v1.16.1-rc.1 // indirect
 	github.com/rancher/ali-operator v1.16.1-rc.2 // indirect
-	github.com/rancher/eks-operator v1.16.1-rc.1 // indirect
+	github.com/rancher/eks-operator v1.16.1-rc.2 // indirect
 	github.com/rancher/fleet/pkg/apis v0.17.0 // indirect
 	github.com/rancher/gke-operator v1.16.1-rc.1 // indirect
 	github.com/robfig/cron/v3 v3.0.1 // indirect
