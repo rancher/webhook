@@ -34,20 +34,20 @@ require (
 	github.com/evanphx/json-patch v5.9.11+incompatible
 	github.com/go-ldap/ldap/v3 v3.4.13
 	github.com/gorilla/mux v1.8.1
-	github.com/rancher/dynamiclistener v0.7.7
+	github.com/rancher/dynamiclistener v0.7.8-rc.1
 	github.com/rancher/jsonpath v0.0.0-20250620213443-ad24535cf0c1
 	github.com/rancher/lasso v0.2.5
 	github.com/rancher/rancher/pkg/apis v0.0.0-20261204115415-e106048cdd7b
 	github.com/rancher/rke v1.8.6
 	github.com/rancher/wrangler/v3 v3.3.5
 	github.com/robfig/cron v1.2.0
-	github.com/sirupsen/logrus v1.9.4
+	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/mock v0.6.0
 	golang.org/x/text v0.44.0
 	golang.org/x/tools v0.52.0
-	k8s.io/api v0.34.10
-	k8s.io/apimachinery v0.34.10
+	k8s.io/api v0.34.11
+	k8s.io/apimachinery v0.34.12
 	k8s.io/apiserver v0.34.10
 	k8s.io/client-go v12.0.0+incompatible
 	k8s.io/kubernetes v1.34.13
