@@ -39,7 +39,7 @@ require (
 	github.com/rancher/norman v0.10.2
 	github.com/rancher/rancher/pkg/apis v0.0.0-20261208074659-237a3b467e86
 	github.com/rancher/rancher/pkg/plan v0.0.0-20260828234415-cde38be6980a
-	github.com/rancher/wrangler/v3 v3.8.1-rc.1
+	github.com/rancher/wrangler/v3 v3.8.1
 	github.com/robfig/cron v1.2.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
