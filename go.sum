@@ -149,8 +149,8 @@ github.com/rancher/aks-operator v1.15.5-rc.1 h1:4PYMdTJdUev9tPLB6A53F1vH72sdn1CL
 github.com/rancher/aks-operator v1.15.5-rc.1/go.mod h1:co1vpB/bGPCGKJBZAzmUTohWfPdKK6StFZSOxvB49WA=
 github.com/rancher/ali-operator v1.15.4-rc.1 h1:BzGinnpDE90OhdcGmRYcYInPo1vA6S4cGPDpaoSs+38=
 github.com/rancher/ali-operator v1.15.4-rc.1/go.mod h1:l+dHy1LGLUdz6qb0WUoUX4gbUUghj2cyWGXege0ADDQ=
-github.com/rancher/dynamiclistener v0.9.3 h1:hhiwFy51FqH+1zc9pmq9WQqDGIVoIL6aMochWzug6gs=
-github.com/rancher/dynamiclistener v0.9.3/go.mod h1:8vf06Xo75ioz6zIUAKIdrIGK2bsg/8sblbf6A9n5x3s=
+github.com/rancher/dynamiclistener v0.9.5-rc.1 h1:zNyeMX9fAgviypBFTYQGm/nKnULbz7u3rvwRF/w0xl4=
+github.com/rancher/dynamiclistener v0.9.5-rc.1/go.mod h1:OcoGWlOVkFFS/vsz99zlzduBsbH174FtbeVKICeUwac=
 github.com/rancher/eks-operator v1.15.5-rc.1 h1:2NXr/K2ait35BGmeQ9YCNZ5rmEyXJCG5MtMwRFk2KRg=
 github.com/rancher/eks-operator v1.15.5-rc.1/go.mod h1:YfbNRxiKm3vGCBVFp0DPGUvKRBVQwsj1aHCDTSyTes0=
 github.com/rancher/fleet/pkg/apis v0.16.4 h1:t3XDDm4urhGKTvi73u9/89+zZpa91HyxlqiLALUo3vY=
