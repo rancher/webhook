@@ -40,7 +40,7 @@ require (
 	github.com/rancher/lasso v0.2.9
 	github.com/rancher/rancher/pkg/apis v0.0.0-20261207150143-aaab403e0eca
 	github.com/rancher/rancher/pkg/plan v0.0.0-20260428222332-2696373f4152
-	github.com/rancher/wrangler/v3 v3.7.2
+	github.com/rancher/wrangler/v3 v3.7.3-rc.1
 	github.com/robfig/cron v1.2.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
@@ -49,7 +49,7 @@ require (
 	golang.org/x/tools v0.52.0
 	k8s.io/api v0.36.7
 	k8s.io/apimachinery v0.36.7
-	k8s.io/apiserver v0.36.6
+	k8s.io/apiserver v0.36.7
 	k8s.io/client-go v12.0.0+incompatible
 	k8s.io/kubernetes v1.36.6
 	k8s.io/pod-security-admission v0.36.6
@@ -134,14 +134,14 @@ require (
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	k8s.io/apiextensions-apiserver v0.36.7 // indirect
-	k8s.io/code-generator v0.36.6 // indirect
-	k8s.io/component-base v0.36.6 // indirect
+	k8s.io/code-generator v0.36.7 // indirect
+	k8s.io/component-base v0.36.7 // indirect
 	k8s.io/component-helpers v0.36.4 // indirect
 	k8s.io/controller-manager v0.36.4 // indirect
 	k8s.io/gengo v0.0.0-20250130153323-76c5745d3511 // indirect
 	k8s.io/gengo/v2 v2.0.0-20260408192533-25e2208e0dc3 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
-	k8s.io/kube-aggregator v0.36.4 // indirect
+	k8s.io/kube-aggregator v0.36.7 // indirect
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad // indirect
 	k8s.io/kubelet v0.36.4 // indirect
 	sigs.k8s.io/cluster-api v1.13.3
