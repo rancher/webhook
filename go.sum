@@ -140,8 +140,8 @@ github.com/rancher/rancher/pkg/apis v0.0.0-20261204115415-e106048cdd7b h1:xCUVlt
 github.com/rancher/rancher/pkg/apis v0.0.0-20261204115415-e106048cdd7b/go.mod h1:4d4UGTxLEkjAiCSXzKJBTMiodYCj43/sCPHipyci7mA=
 github.com/rancher/rke v1.8.6 h1:JHVWweWOUYFGirt5an7jmOZDRrrE6aU3ZpV1a1jSeSs=
 github.com/rancher/rke v1.8.6/go.mod h1:EaAkq796bgmmx/s15Xz0TvCkBOfepMOqO8tFockOmis=
-github.com/rancher/wrangler/v3 v3.3.6-rc.1 h1:ucJoecudacilk8SOmbDIgmZkPbdDJvnbP1GQkvK3hfM=
-github.com/rancher/wrangler/v3 v3.3.6-rc.1/go.mod h1:+dMRT7lj6+hTFYCprbKyQtsxoRnr8jT2lM1jJPwEqcM=
+github.com/rancher/wrangler/v3 v3.3.6 h1:taav3rMctsg13jgokaKNVP+JXJSSy6ip1IgvDPsBU+Q=
+github.com/rancher/wrangler/v3 v3.3.6/go.mod h1:+dMRT7lj6+hTFYCprbKyQtsxoRnr8jT2lM1jJPwEqcM=
 github.com/robfig/cron v1.2.0 h1:ZjScXvvxeQ63Dbyxy76Fj3AT3Ut0aKsyd2/tl3DTMuQ=
 github.com/robfig/cron v1.2.0/go.mod h1:JGuDeoQd7Z6yL4zQhZ3OPEVHB7fL6Ka6skscFHfmt2k=
 github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0tI/otEQ=
