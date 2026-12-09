@@ -27,8 +27,8 @@ const (
 	harvesterController           = "system:serviceaccount:harvester-system:harvester"
 )
 
-// Both kubernetes quota controller and api server are allowed to update the
-// status of quota resources, managed or not.
+// The kubernetes quota controller, the api server, and the harvester controller
+// are allowed to update the status of quota resources, managed or not.
 var allowedStatusUpdaters = []string{
 	kubernetesQuotaController,
 	kubernetesAPIServer,
