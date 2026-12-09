@@ -124,19 +124,18 @@ func (a *admitter) Admit(request *admission.Request) (*admissionv1.AdmissionResp
 				"users are forbidden from promoting resources to Rancher management. Remove the marker label",
 			), nil
 		}
-		// old == new
-		// Checking only managed resources
-		if newHasMarkerLabel {
-			// Status updates are allowed to some controllers
-			if request.SubResource == "status" {
-				if slices.Contains(allowedStatusUpdaters, request.UserInfo.Username) {
-					return admission.ResponseAllowed(), nil
-				}
-
-				logrus.Warnf("rejected resource quota status update from %q", request.UserInfo.Username)
-
-				return admission.ResponseBadRequest("status is immutable"), nil
+		// Status updates, managed or not, are allowed only to some controllers
+		if request.SubResource == "status" {
+			if slices.Contains(allowedStatusUpdaters, request.UserInfo.Username) {
+				return admission.ResponseAllowed(), nil
 			}
+
+			logrus.Warnf("rejected resource quota status update from %q", request.UserInfo.Username)
+
+			return admission.ResponseBadRequest("status is immutable"), nil
+		}
+		// Other updates are checked only for managed resources
+		if newHasMarkerLabel {
 			// The harvester controller is permitted general updates
 			// Such requests are part of harvester's auto-scaling
 			if request.UserInfo.Username == harvesterController {
