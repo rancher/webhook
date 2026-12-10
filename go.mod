@@ -38,7 +38,7 @@ require (
 	github.com/rancher/dynamiclistener v0.8.5
 	github.com/rancher/jsonpath v0.0.0-20250620213443-ad24535cf0c1
 	github.com/rancher/lasso v0.2.8
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261207150145-0a4097997ba0
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261208221017-a6e6a99f4f16
 	github.com/rancher/rke v1.8.6
 	github.com/rancher/wrangler/v3 v3.6.2
 	github.com/robfig/cron v1.2.0
@@ -105,7 +105,7 @@ require (
 	github.com/rancher/aks-operator v1.14.9-rc.1 // indirect
 	github.com/rancher/ali-operator v1.14.8-rc.1 // indirect
 	github.com/rancher/eks-operator v1.14.9-rc.1 // indirect
-	github.com/rancher/fleet/pkg/apis v0.15.9 // indirect
+	github.com/rancher/fleet/pkg/apis v0.15.10-beta.1 // indirect
 	github.com/rancher/gke-operator v1.14.10-rc.1 // indirect
 	github.com/rancher/norman v0.8.10
 	github.com/robfig/cron/v3 v3.0.1 // indirect
