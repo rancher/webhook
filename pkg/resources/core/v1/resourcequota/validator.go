@@ -24,13 +24,15 @@ const (
 	kubernetesNamespaceController = "system:serviceaccount:kube-system:namespace-controller"
 	kubernetesQuotaController     = "system:serviceaccount:kube-system:resourcequota-controller"
 	kubernetesAPIServer           = "system:apiserver"
+	harvesterController           = "system:serviceaccount:harvester-system:harvester"
 )
 
-// Both kubernetes quota controller and api server are allowed to update the
-// status of quota resources, managed or not.
+// The kubernetes quota controller, the api server, and the harvester controller
+// are allowed to update the status of quota resources, managed or not.
 var allowedStatusUpdaters = []string{
 	kubernetesQuotaController,
 	kubernetesAPIServer,
+	harvesterController,
 }
 
 // defaultResourceQuotaLabel is the label that Rancher sets on the namespace
@@ -108,21 +110,22 @@ func (a *admitter) Admit(request *admission.Request) (*admissionv1.AdmissionResp
 			), nil
 		}
 	case admissionv1.Update:
+		oldHasMarkerLabel := hasMarkerLabel(oldRq)
+		newHasMarkerLabel := hasMarkerLabel(newRq)
+		// Reject the user's attempt to demote a Rancher-managed resource.
+		if oldHasMarkerLabel && !newHasMarkerLabel {
+			return admission.ResponseBadRequest(
+				"users are forbidden from changing resources managed by Rancher",
+			), nil
+		}
+		// Reject the user's attempt to promote an unmanaged resource to Rancher managed.
+		if !oldHasMarkerLabel && newHasMarkerLabel {
+			return admission.ResponseBadRequest(
+				"users are forbidden from promoting resources to Rancher management. Remove the marker label",
+			), nil
+		}
+		// Status updates, managed or not, are allowed only to some controllers
 		if request.SubResource == "status" {
-			oldHasMarkerLabel := hasMarkerLabel(oldRq)
-			newHasMarkerLabel := hasMarkerLabel(newRq)
-			if oldHasMarkerLabel && !newHasMarkerLabel {
-				// Reject the user's attempt to demote a Rancher-managed resource.
-				return admission.ResponseBadRequest(
-					"users are forbidden from changing resources managed by Rancher",
-				), nil
-			}
-			if !oldHasMarkerLabel && newHasMarkerLabel {
-				// Reject the user's attempt to promote an unmanaged resource to Rancher managed.
-				return admission.ResponseBadRequest(
-					"users are forbidden from promoting resources to Rancher management. Remove the marker label",
-				), nil
-			}
 			if slices.Contains(allowedStatusUpdaters, request.UserInfo.Username) {
 				return admission.ResponseAllowed(), nil
 			}
@@ -131,17 +134,16 @@ func (a *admitter) Admit(request *admission.Request) (*admissionv1.AdmissionResp
 
 			return admission.ResponseBadRequest("status is immutable"), nil
 		}
-		if hasMarkerLabel(oldRq) {
-			// Reject the user's attempt to update the
-			// rancher-managed quota resource
+		// Other updates are checked only for managed resources
+		if newHasMarkerLabel {
+			// The harvester controller is permitted general updates
+			// Such requests are part of harvester's auto-scaling
+			if request.UserInfo.Username == harvesterController {
+				return admission.ResponseAllowed(), nil
+			}
+			// Nothing else
 			return admission.ResponseBadRequest(
 				"users are forbidden from changing resources managed by Rancher",
-			), nil
-		}
-		if hasMarkerLabel(newRq) {
-			// Reject the user's attempt to promote an unmanaged resource to Rancher managed
-			return admission.ResponseBadRequest(
-				"users are forbidden from promoting resources to Rancher management. Remove the marker label",
 			), nil
 		}
 	case admissionv1.Delete:
