@@ -1,6 +1,6 @@
 module github.com/rancher/webhook
 
-go 1.26.11
+go 1.26.12
 
 replace (
 	k8s.io/apiextensions-apiserver => k8s.io/apiextensions-apiserver v0.36.7
