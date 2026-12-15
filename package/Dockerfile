@@ -5,7 +5,7 @@
 # rancher/ci-image per RFD 0070: it bundles golangci-lint and the CLI tools
 # those stages need, which the minimal appco-go image lacks.
 # ===============
-FROM --platform=$BUILDPLATFORM ghcr.io/rancher/ci-image/go1.27:1.27.4 AS build
+FROM --platform=$BUILDPLATFORM ghcr.io/rancher/ci-image/go1.27:1.27.5 AS build
 
 # Set up build cache
 ENV GOMODCACHE=/root/.cache/go/modcache
@@ -32,7 +32,7 @@ RUN --mount=type=cache,target=/root/.cache,id=rancher go mod download
 # because appco-go is a minimal Go toolchain without the extra tooling the
 # test/validate stages rely on.
 # ===============
-FROM --platform=$BUILDPLATFORM registry.suse.com/rancher/appco-go:1.27.4 AS webhook-build
+FROM --platform=$BUILDPLATFORM registry.suse.com/rancher/appco-go:1.27.5 AS webhook-build
 ENV GOMODCACHE=/root/.cache/go/modcache
 ENV GOCACHE=/root/.cache/go/cache
 ENV CGO_ENABLED=0
