@@ -89,7 +89,7 @@ COPY --from=integration-test-build /dist/rancher-webhook-integration.test /ranch
 # ===============
 # Final Stage
 # ===============
-FROM registry.suse.com/bci/bci-nano:16.0@sha256:460ad2fa7a69eaf6cd2e97fbe163a7980ee787fe3190fa0db7538f0c547bb4e3
+FROM registry.suse.com/bci/bci-nano:16.0@sha256:835a466aa014988165d4be3ef6421b233495bca9c46adbf8964da21ceea918e7
 
 # Copy the compiled binary from the webhook-build stage
 COPY --from=webhook-build /dist/webhook /usr/bin/
