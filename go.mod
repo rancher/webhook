@@ -38,7 +38,7 @@ require (
 	github.com/rancher/dynamiclistener v0.9.5
 	github.com/rancher/jsonpath v0.0.0-20260423141252-c4e0c565a09f
 	github.com/rancher/lasso v0.2.9
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261217070825-9a7448c2a588
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261217231245-50042b91d217
 	github.com/rancher/rancher/pkg/plan v0.0.0-20260428222332-2696373f4152
 	github.com/rancher/wrangler/v3 v3.7.3
 	github.com/robfig/cron v1.2.0
