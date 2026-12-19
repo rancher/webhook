@@ -38,7 +38,7 @@ require (
 	github.com/rancher/dynamiclistener v0.8.5
 	github.com/rancher/jsonpath v0.0.0-20250620213443-ad24535cf0c1
 	github.com/rancher/lasso v0.2.8
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261217071532-fa8049faad5a
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261217212701-3c532867edb3
 	github.com/rancher/rke v1.8.6
 	github.com/rancher/wrangler/v3 v3.6.2
 	github.com/robfig/cron v1.2.0
@@ -51,7 +51,7 @@ require (
 	k8s.io/apimachinery v0.35.8
 	k8s.io/apiserver v0.35.7
 	k8s.io/client-go v12.0.0+incompatible
-	k8s.io/kubernetes v1.35.11
+	k8s.io/kubernetes v1.35.12
 	k8s.io/pod-security-admission v0.35.7
 	k8s.io/utils v0.0.0-20260108192941-914a6e750570
 	sigs.k8s.io/controller-runtime v0.23.3
