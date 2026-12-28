@@ -36,7 +36,6 @@ require (
 	github.com/go-ldap/ldap/v3 v3.4.15
 	github.com/rancher/jsonpath v0.0.0-20260423141252-c4e0c565a09f
 	github.com/rancher/lasso v0.2.10
-	github.com/rancher/norman v0.11.1
 	github.com/rancher/rancher/pkg/apis v0.0.0-20261224150120-6555af6eb6b1
 	github.com/rancher/rancher/pkg/plan v0.0.0-20260828234415-cde38be6980a
 	github.com/rancher/wrangler/v3 v3.8.1
@@ -114,6 +113,7 @@ require (
 	github.com/rancher/eks-operator v1.16.0 // indirect
 	github.com/rancher/fleet/pkg/apis v0.17.0-rc.1 // indirect
 	github.com/rancher/gke-operator v1.16.0 // indirect
+	github.com/rancher/norman v0.10.2 // indirect
 	github.com/robfig/cron/v3 v3.0.1 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
